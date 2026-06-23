@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffe4ec,
+        #ffd6e7
+    );
+
+    font-family:Arial, sans-serif;
+    overflow:hidden;
+}
+
+.container{
+    position:relative;
+
+    width:500px;
+
+    background:rgba(255,255,255,0.95);
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:
+        0 15px 40px rgba(255,105,180,.25);
+}
+
+.cat-img{
+    width:140px;
+    margin-bottom:15px;
+    animation:bounce 2s infinite;
+}
+
+h1{
+    font-size:34px;
+    color:#222;
+    margin-bottom:30px;
+    line-height:1.3;
+}
+
+.buttons{
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    gap:20px;
+
+    margin-top:20px;
+
+    height:120px;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+#yesBtn{
+    background:linear-gradient(
+        180deg,
+        #ff4f8f,
+        #e91e63
+    );
+
+    color:white;
+
+    padding:18px 70px;
+
+    border-radius:15px;
+
+    font-size:24px;
+
+    box-shadow:
+        0 10px 20px rgba(233,30,99,.35);
+}
+
+#yesBtn:hover{
+    transform:scale(1.05);
+}
+
+#noBtn{
+    position:absolute;
+
+    left:320px;
+    top:25px;
+
+    background:transparent;
+
+    border:none;
+
+    color:#333;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    z-index:1000;
+}
+
+.smallText{
+    margin-top:10px;
+
+    color:#ff6b9a;
+
+    font-style:italic;
+}
+
+.success-page{
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.success-cat{
+    width:300px;
+    max-width:80vw;
+
+    border-radius:20px;
+
+    animation:bounce 2s infinite;
+}
+
+.success-page h1{
+    color:#ff3d7f;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+.success-page h2{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.success-page p{
+    font-size:22px;
+    color:#555;
+}
+
+.heart{
+    position:absolute;
+    pointer-events:none;
+}
+
+@keyframes bounce{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+@media(max-width:600px){
+
+    .container{
+        width:90%;
+        padding:30px 20px;
+    }
+
+    h1{
+        font-size:26px;
+    }
+
+    .cat-img{
+        width:110px;
+    }
+
+    #yesBtn{
+        padding:15px 50px;
+        font-size:20px;
+    }
+}
